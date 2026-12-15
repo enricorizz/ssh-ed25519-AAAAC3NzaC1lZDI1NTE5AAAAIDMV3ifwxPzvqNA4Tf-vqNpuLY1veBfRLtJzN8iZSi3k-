@@ -200,3 +200,43 @@ def test_channel_announces_new_story_once(tmp_path):
         assert await scheduler.announce_in_channel(bot, db, cfg) == 0
 
     asyncio.run(run())
+
+
+def test_channel_calendar_posts_on_time_and_opens_polls(tmp_path):
+    from aiogram.methods import SendPhoto
+    db, cfg, session, bot, _ = _setup(tmp_path, channel="@canale")
+    (cfg.content_dir / "channel").mkdir()
+    (cfg.content_dir / "channel" / "a.jpg").write_bytes(b"\xff\xd8fake")
+    (cfg.content_dir / "channel_posts.json").write_text(json.dumps({"posts": [
+        {"at": "2026-12-16 21:30", "text": "vecchio"},
+        {"at": "2026-12-20 21:30", "text": "con foto", "image": "channel/a.jpg"},
+        {"at": "2026-12-20 21:31", "text": "vota", "poll": {"question": "Dove?", "options": ["A", "B"]}},
+        {"at": "2026-12-25 21:30", "text": "futuro"},
+    ]}))
+    db.upsert_user(42, None, None, None)
+    db.set_user(42, age_ok=1)
+    posts = scheduler.load_channel_posts(cfg)
+    now = posts[2]["ts"] + 60  # 20 dicembre 21:32 ora italiana
+
+    async def run():
+        assert await scheduler.channel_posts_round(bot, db, cfg, now=now) == 2
+        assert session.of(SendPhoto)[-1].caption == "con foto"
+        assert db.last_poll()["question"] == "Dove?"
+        assert any(m.chat_id == 42 and "Dove?" in m.text for m in session.of(SendMessage))
+        assert not any(getattr(m, "text", "") in ("vecchio", "futuro") for m in session.of(SendMessage))
+        assert await scheduler.channel_posts_round(bot, db, cfg, now=now) == 0  # niente doppioni
+
+    asyncio.run(run())
+
+
+def test_real_channel_calendar_is_valid():
+    from pathlib import Path
+    cfg = Config(bot_token="1:x", admin_ids=frozenset(), content_dir=Path(__file__).parent.parent / "content")
+    posts = scheduler.load_channel_posts(cfg)
+    assert len(posts) == 30 and len({p["at"] for p in posts}) == 30
+    for p in posts:
+        limit = 1024 if p.get("image") else 4096
+        assert len(p["text"]) <= limit, p["at"]
+        assert p["text"].count("<b>") == p["text"].count("</b>")
+        if p.get("image"):
+            assert (cfg.content_dir / p["image"]).exists(), p["image"]

@@ -83,6 +83,11 @@ CREATE TABLE IF NOT EXISTS wishes (
     text     TEXT NOT NULL,
     at       INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS channel_posts_done (
+    key      TEXT PRIMARY KEY,   -- data e ora del post nel calendario
+    status   TEXT NOT NULL,      -- pubblicato | saltato
+    at       INTEGER NOT NULL
+);
 CREATE INDEX IF NOT EXISTS plays_user ON plays(user_id);
 """
 
@@ -415,6 +420,15 @@ class DB:
         return [s for s in self.published(now)
                 if not s.secret and s.publish_at >= now - 2 * 24 * 3600 and not self.conn.execute(
                     "SELECT announced FROM stories WHERE slug=?", (s.slug,)).fetchone()[0]]
+
+    def channel_post_done(self, key: str) -> bool:
+        return self.conn.execute(
+            "SELECT 1 FROM channel_posts_done WHERE key=?", (key,)).fetchone() is not None
+
+    def mark_channel_post(self, key: str, status: str) -> None:
+        self.conn.execute("INSERT OR REPLACE INTO channel_posts_done(key, status, at) VALUES (?,?,?)",
+                          (key, status, int(time.time())))
+        self.conn.commit()
 
     def mark_announced(self, slug: str) -> None:
         self.conn.execute("UPDATE stories SET announced=1 WHERE slug=?", (slug,))

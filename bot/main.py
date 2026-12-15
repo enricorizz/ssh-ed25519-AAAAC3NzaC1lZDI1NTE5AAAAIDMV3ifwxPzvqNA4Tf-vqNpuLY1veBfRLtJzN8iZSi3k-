@@ -53,10 +53,12 @@ async def main() -> None:
     await bot.set_my_short_description(SHORT_DESCRIPTION)
 
     nightly = asyncio.create_task(scheduler.run_forever(bot, db, cfg))
+    channel = asyncio.create_task(scheduler.run_channel_posts(bot, db, cfg))
     try:
         await dp.start_polling(bot, allowed_updates=dp.resolve_used_update_types())
     finally:
         nightly.cancel()
+        channel.cancel()
 
 
 if __name__ == "__main__":
