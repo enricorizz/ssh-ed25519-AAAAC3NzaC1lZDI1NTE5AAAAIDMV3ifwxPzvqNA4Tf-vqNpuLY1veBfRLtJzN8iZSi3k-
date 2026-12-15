@@ -32,6 +32,7 @@ AFTER_FREE = (
     "<b>Con l'abbonamento</b> ricevi:\n"
     "• una storia nuova ogni sera alle 23:00\n"
     "• tutto l'archivio, quando vuoi\n"
+    "• il voto sul posto dove ti porterà la prossima storia\n"
     "• disdetta in qualsiasi momento con /annulla\n\n"
     "{price} Stelle Telegram ogni 30 giorni (circa 9,90€)."
 )
@@ -113,6 +114,9 @@ DELETE_DONE = "Dati cancellati. Se torni, ripartiamo da zero."
 HELP = (
     "/storia: la storia di stanotte\n"
     "/archivio: tutte le storie\n"
+    "/invita: regala la prima storia a un amico e guadagna chiavi\n"
+    "/vota: scegli dove ti porta la prossima storia\n"
+    "/desiderio: dimmi, in anonimo, dove vorresti addormentarti\n"
     "/abbonati: abbonamento\n"
     "/stato: il tuo abbonamento\n"
     "/annulla: disdici il rinnovo\n"
@@ -127,3 +131,55 @@ INVOICE_DESCRIPTION = (
     "Una storia audio nuova ogni sera alle 23:00 e tutto l'archivio. "
     "Rinnovo ogni 30 giorni, disdici quando vuoi. Solo maggiorenni. Voce AI."
 )
+
+# ---------------------------------------------------------------- community
+
+INVITE = (
+    "<b>Porta qualcuno con te.</b>\n\n"
+    "Questo è il tuo link personale:\n{link}\n\n"
+    "Chi lo apre riceve la prima storia in regalo, come l'hai ricevuta tu. "
+    "Quando la ascolta, tu ricevi una <b>chiave</b> 🗝.\n\n"
+    "Una chiave apre per sempre una storia chiusa dell'archivio, oppure una delle "
+    "<b>storie segrete</b>, che non escono mai alle 23:00 e non si comprano.\n\n"
+    "Chiavi che hai ora: <b>{keys}</b> · amici arrivati: {friends}"
+)
+INVITE_SHARE = "Ascolta questa prima storia, poi dimmi se sei riuscito a restare sveglio. 🌙"
+BTN_SHARE = "Manda il link a un amico"
+KEY_EARNED = (
+    "🗝 Qualcuno è arrivato con il tuo link e ha ascoltato la prima storia.\n"
+    "Hai una chiave nuova (ora ne hai {keys}). Usala da /archivio."
+)
+KEY_ASK = "Vuoi usare una chiave per aprire per sempre <b>{title}</b>? Ne hai {keys}."
+BTN_USE_KEY = "Sì, usa una chiave 🗝"
+KEY_USED = "Aperta. È tua per sempre."
+KEY_NONE = "Non hai chiavi. Le guadagni invitando qualcuno con /invita."
+SECRET_LOCKED = "Questa è una storia segreta: si apre solo con una chiave. Le chiavi si guadagnano con /invita."
+ARCHIVE_SECRET_PREFIX = "🗝 "
+
+VOTE_NONE = "Nessuna votazione aperta in questo momento. Ti avviso quando ce n'è una."
+VOTE_THANKS = "Voto registrato: <b>{option}</b>. Puoi cambiarlo finché la votazione è aperta."
+VOTE_CLOSED = "Questa votazione è chiusa."
+VOTE_INTRO = "<b>Dove ti porto la prossima volta?</b>\n{question}\n\nVota qui sotto. Il voto è anonimo."
+
+WISH_ASK = (
+    "Scrivimi in un solo messaggio <b>dove</b> vorresti addormentarti, o <b>chi</b> vorresti "
+    "incontrare in una storia: un luogo, un'epoca, un'atmosfera.\n\n"
+    "È anonimo: leggo solo il testo, non il tuo nome. Niente di esplicito, grazie."
+)
+WISH_THANKS = "Ricevuto. Se diventa una storia, la riconoscerai. Buonanotte."
+
+WINBACK = (
+    "È da un po' che non ci sentiamo.\n\n"
+    "Nel frattempo sono uscite storie nuove, e la voce è sempre la stessa: bassa, lenta, "
+    "accanto a te. Se ti mancano le notti così, l'abbonamento è qui sotto. Disdici quando vuoi."
+)
+
+CHANNEL = "Il canale pubblico di Sonno Proibito, con anteprime e votazioni: {url}"
+CHANNEL_NONE = "Il canale pubblico arriva presto."
+CHANNEL_NEW_STORY = (
+    "🌙 <b>Stanotte alle 23:00: {title}</b>\n\n"
+    "<i>{teaser}</i>\n\n"
+    "Per gli abbonati del bot. La prima storia è sempre gratis.\n"
+    "<i>Voce generata con AI · 18+</i>"
+)
+BTN_CHANNEL_LISTEN = "Ascolta nel bot"
