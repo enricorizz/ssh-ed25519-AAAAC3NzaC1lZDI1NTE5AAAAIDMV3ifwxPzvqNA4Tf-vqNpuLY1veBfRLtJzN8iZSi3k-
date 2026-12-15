@@ -84,6 +84,53 @@ Più calma. Più vera.»
 [pause] Ti accorgi che il tuo nome, adesso, non ti viene in mente.
 Non ti preoccupa. È come una cosa lasciata nella tasca della giacca.
 
+[whispers] «Vieni,» dice. «Prima, ti faccio vedere il lago.»
+
+[slowly] Si alza e apre una portafinestra alta, con le tende di lino che si gonfiano appena.
+Fuori c'è una terrazza di pietra, ancora tiepida del giorno.
+Ti avvolge in una coperta di lana, morbida, pesante, e ti fa sedere su una sdraio di legno.
+Lei resta in piedi dietro di te. Senti le sue mani appoggiate allo schienale, vicino alle tue spalle.
+
+Il lago è lì sotto. Nero e lucido.
+La luna ci disegna sopra una strada d'argento che arriva fino ai tuoi piedi.
+Non c'è vento. Solo, ogni tanto, una piccola onda che tocca la riva.
+
+[whispers] «Ascoltala,» dice. «Arriva... e se ne va.»
+
+L'onda arriva... e se ne va.
+Il tuo respiro, senza che tu lo decida, si mette a seguirla.
+Dentro, quando l'acqua sale sulla ghiaia.
+Fuori, quando torna indietro.
+
+«Ogni onda porta via qualcosa,» sussurra.
+«Una telefonata. Una scadenza. Una parola detta male.
+Non devi sceglierle tu. Il lago sa quali prendere.»
+
+Dentro... e l'onda sale.
+Fuori... e l'onda torna al lago, con qualcosa di tuo che non ti serve più.
+
+[pause] Sulla riva opposta c'è un paese addormentato.
+Vedi tre luci accese. Gialle, piccolissime.
+Lei le indica con un dito, vicino al tuo viso.
+
+«Guarda. Adesso se ne spegne una.»
+
+E una delle luci si spegne.
+
+«Adesso un'altra.»
+
+Si spegne anche la seconda.
+
+«L'ultima la lasciamo a te. Si spegne quando vuoi.»
+
+Guardi l'ultima luce. È calda, ferma. Poi diventa più piccola... più piccola...
+e non sai più se si è spenta lei o se hai chiuso gli occhi tu.
+
+[softly] «Bene,» dice. «Ora rientriamo. Il fuoco ci aspetta.»
+
+Ti aiuta ad alzarti. La coperta ti scivola sulle spalle.
+Rientrate insieme, e la portafinestra si chiude piano dietro di voi. Torni a sdraiarti sul divano.
+
 [slowly] Lei comincia a parlare più piano, al ritmo del fuoco.
 
 «Senti il calore sui piedi?

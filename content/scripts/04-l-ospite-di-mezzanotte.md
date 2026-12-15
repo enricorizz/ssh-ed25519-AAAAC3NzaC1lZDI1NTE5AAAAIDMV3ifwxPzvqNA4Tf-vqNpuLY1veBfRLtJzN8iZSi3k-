@@ -74,6 +74,48 @@ Non rispondi. Lei non aspetta una risposta.
 Domattina non ci sarà più traccia di niente.
 Né di dove sei arrivato. Né di dove volevi andare.»
 
+[pause] Poi comincia a raccontare.
+
+[whispers] «Quando ero piccola, in una casa come questa, d'inverno, mia nonna faceva un gioco.
+Spegneva tutte le luci, apriva le tende, e diceva: contiamo i fiocchi.
+Non si riesce mai, a contarli. Sono troppi. Arrivi a dieci, a venti... e poi ti perdi.
+E quando ti perdi, dormi.»
+
+Ride piano, appena. Un respiro più lungo degli altri.
+
+«Proviamo?»
+
+[slowly] Guardi la finestra. Il vetro è un quadrato di buio pieno di bianco che scende.
+Ne scegli uno. Un fiocco grande, lento.
+Uno...
+Lo segui mentre cade, finché tocca il davanzale e scompare.
+Due...
+Un altro, più piccolo, che gira su se stesso prima di posarsi.
+Tre...
+Quattro...
+I fiocchi cominciano a confondersi. Quale stavi guardando?
+Cinque... o forse sei...
+
+«Ti sei perso?» sussurra lei.
+
+Ti sei perso.
+
+«Bene. È lì che volevo portarti.»
+
+[slowly] Si alza, e apre lo sportello della stufa. Ci mette dentro un ciocco di legno.
+Senti il legno che prende fuoco, piano: uno scricchiolio, un sospiro, poi un calore nuovo che riempie la stanza.
+
+Quel calore arriva fino al letto.
+Prima ai piedi, sotto il piumone.
+Poi sale alle caviglie, alle ginocchia, e le gambe diventano morbide, pesanti, lontane.
+Arriva alla pancia, che si rilassa e si lascia andare.
+Arriva al petto, e il respiro si fa più lungo.
+Arriva alle spalle, e le spalle scendono, scendono, finché il materasso le tiene tutte.
+Arriva al collo, al viso, alla fronte.
+E la fronte, finalmente, si distende.
+
+Lei torna a sedersi, questa volta più vicino, e ricomincia a parlare, piano.
+
 [slowly] Mentre parla, senti la neve cadere anche dentro di te.
 Una neve calda, lenta.
 Si posa sulla fronte, e la fronte si distende.
