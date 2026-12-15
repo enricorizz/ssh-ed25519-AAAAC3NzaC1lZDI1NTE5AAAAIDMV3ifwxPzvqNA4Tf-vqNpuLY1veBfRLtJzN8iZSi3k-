@@ -1,0 +1,41 @@
+{
+  "_nota": "Catalogo delle storie. Una storia appare nel bot solo se ha un file audio (o e' stata caricata dall'admin con #storia) e se publish_at (unix time) e' passato. Le storie senza 'audio' hanno solo il copione in content/scripts/ e restano nascoste finche' non vengono narrate. publish_at in Europe/Rome: Villa subito, Room 312 gio 17/12 23:00, L'ospite sab 19/12 23:00. Il Treno ha un nuovo nome file (-v2) perche' cosi' il bot scarta il file_id Telegram della vecchia narrazione.",
+  "stories": [
+    {
+      "slug": "il-treno-delle-2340",
+      "title": "Il treno delle 23:40",
+      "teaser": "Una cabina di notte, le Alpi fuori dal finestrino, e una sconosciuta che sa il tuo nome.",
+      "audio": "audio/il-treno-delle-2340-v2.mp3",
+      "duration": 1196,
+      "free": true,
+      "publish_at": 0
+    },
+    {
+      "slug": "la-villa-sul-lago",
+      "title": "La villa sul lago",
+      "teaser": "Tutte le finestre spente tranne una. Qualcuno ti aspetta davanti al camino.",
+      "audio": "audio/la-villa-sul-lago.mp3",
+      "duration": 1196,
+      "publish_at": 0,
+      "free": false
+    },
+    {
+      "slug": "room-312",
+      "title": "Room 312",
+      "teaser": "Un albergo di Parigi, un corridoio anni Cinquanta, una porta lasciata socchiusa.",
+      "audio": "audio/room-312.mp3",
+      "duration": 1196,
+      "publish_at": 1797544800,
+      "free": false
+    },
+    {
+      "slug": "l-ospite-di-mezzanotte",
+      "title": "L'ospite di mezzanotte",
+      "teaser": "Una baita isolata, la neve che cade, e qualcuno che bussa proprio quando stai per dormire.",
+      "audio": "audio/l-ospite-di-mezzanotte.mp3",
+      "duration": 1196,
+      "publish_at": 1797717600,
+      "free": false
+    }
+  ]
+}
