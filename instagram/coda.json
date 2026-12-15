@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "giorno-01-post",
+  "dueAt": "2026-12-16T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-01/post.jpg",
+  "kind": "image",
+  "text": "Il treno delle 23:40 attraversa le Alpi mentre tu ti addormenti.\n\nÈ la prima storia di Sonno Proibito, ed è gratis: venti minuti di voce lenta, neve fuori dal finestrino e una donna che non ti dice il suo nome.\n\nCuffie, luce spenta. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 01: Il treno parte alle 23:40. Tu sei già a bordo."
+ },
+ {
+  "id": "giorno-01-storia1",
+  "dueAt": "2026-12-16T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-01/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 01",
+  "altText": "Stanotte si parte alle 23:40.\nSali?"
+ },
+ {
+  "id": "giorno-01-reel",
+  "dueAt": "2026-12-16T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-01/reel.mp4",
+  "kind": "video",
+  "text": "Il treno parte alle 23:40. Tu sei già a bordo.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-01-storia2",
+  "dueAt": "2026-12-16T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-01/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 01",
+  "altText": "Il treno è in binario.\nPrima storia gratis ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st01"
+ },
+ {
+  "id": "giorno-02-post",
+  "dueAt": "2026-12-17T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-02/post.jpg",
+  "kind": "image",
+  "text": "Niente musica di sottofondo da spa, niente «respira profondamente».\n\nUna voce italiana, bassa, lenta, che ti racconta una storia finché la stanza scompare.\n\nSonno Proibito è su Telegram. La prima storia è gratis, link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 02: La voce che senti stanotte non ha fretta."
+ },
+ {
+  "id": "giorno-02-storia1",
+  "dueAt": "2026-12-17T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-02/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 02",
+  "altText": "Che voce ti fa\naddormentare?"
+ },
+ {
+  "id": "giorno-02-reel",
+  "dueAt": "2026-12-17T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-02/reel.mp4",
+  "kind": "video",
+  "text": "La voce che senti stanotte non ha fretta.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-02-storia2",
+  "dueAt": "2026-12-17T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-02/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 02",
+  "altText": "Ascoltala con le cuffie.\nStanotte ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st02"
+ },
+ {
+  "id": "giorno-03-post",
+  "dueAt": "2026-12-18T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-03/post.jpg",
+  "kind": "image",
+  "text": "Sul lago di Como c'è una villa dove non si fanno domande.\n\n«La villa sul lago» è una delle storie dell'archivio: una terrazza, una lanterna, una voce che ti accompagna fino alla porta e poi si ferma.\n\nIl resto lo immagini tu. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 03: Nessuno, in questa villa, ti chiederà il tuo nome."
+ },
+ {
+  "id": "giorno-03-storia1",
+  "dueAt": "2026-12-18T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-03/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 03",
+  "altText": "Lago, notte, una villa\nsenza nomi.\nCi entreresti?"
+ },
+ {
+  "id": "giorno-03-reel",
+  "dueAt": "2026-12-18T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-03/reel.mp4",
+  "kind": "video",
+  "text": "Nessuno, in questa villa, ti chiederà il tuo nome.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-03-storia2",
+  "dueAt": "2026-12-18T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-03/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 03",
+  "altText": "La porta è socchiusa ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st03"
+ },
+ {
+  "id": "giorno-04-post",
+  "dueAt": "2026-12-19T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-04/post.jpg",
+  "kind": "image",
+  "text": "Stanza 312. Un hotel che forse non esiste, un corridoio troppo silenzioso, una porta lasciata aperta di proposito.\n\nSu Sonno Proibito ogni storia si ferma un attimo prima. Il resto succede quando ti addormenti.\n\nLink in bio, prima storia gratis.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 04: Stanza 312. La porta l'ha lasciata aperta lei."
+ },
+ {
+  "id": "giorno-04-storia1",
+  "dueAt": "2026-12-19T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-04/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 04",
+  "altText": "Busseresti\nalla 312?"
+ },
+ {
+  "id": "giorno-04-reel",
+  "dueAt": "2026-12-19T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-04/reel.mp4",
+  "kind": "video",
+  "text": "Stanza 312. La porta l'ha lasciata aperta lei.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-04-storia2",
+  "dueAt": "2026-12-19T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-04/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 04",
+  "altText": "Non bussare.\nEntra ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st04"
+ },
+ {
+  "id": "giorno-05-post",
+  "dueAt": "2026-12-20T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-05/post.jpg",
+  "kind": "image",
+  "text": "C'è un'ospite che arriva solo a mezzanotte. Non porta niente, non chiede niente. Si siede e ti racconta una storia.\n\n«L'ospite di mezzanotte» è nell'archivio di Sonno Proibito. Solo voce, niente di esplicito.\n\nLink in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 05: L'ospite di mezzanotte arriva sempre puntuale."
+ },
+ {
+  "id": "giorno-05-storia1",
+  "dueAt": "2026-12-20T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-05/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 05",
+  "altText": "Chi apriresti\na mezzanotte?"
+ },
+ {
+  "id": "giorno-05-reel",
+  "dueAt": "2026-12-20T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-05/reel.mp4",
+  "kind": "video",
+  "text": "L'ospite di mezzanotte arriva sempre puntuale.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-05-storia2",
+  "dueAt": "2026-12-20T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-05/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 05",
+  "altText": "Sta già salendo ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st05"
+ },
+ {
+  "id": "giorno-06-post",
+  "dueAt": "2026-12-21T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-06/post.jpg",
+  "kind": "image",
+  "text": "Il trucco è uno solo: le cuffie.\n\nCon le cuffie la voce di Sonno Proibito non è più nella stanza. È accanto a te.\n\nProva stanotte la prima storia, è gratis. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 06: Metti le cuffie. Il resto lo faccio io."
+ },
+ {
+  "id": "giorno-06-storia1",
+  "dueAt": "2026-12-21T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-06/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 06",
+  "altText": "Cuffie o\naltoparlante?"
+ },
+ {
+  "id": "giorno-06-reel",
+  "dueAt": "2026-12-21T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-06/reel.mp4",
+  "kind": "video",
+  "text": "Metti le cuffie. Il resto lo faccio io.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-06-storia2",
+  "dueAt": "2026-12-21T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-06/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 06",
+  "altText": "Cuffie. Fidati ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st06"
+ },
+ {
+  "id": "giorno-07-post",
+  "dueAt": "2026-12-22T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-07/post.jpg",
+  "kind": "image",
+  "text": "Una settimana di storie: un treno, una villa, la stanza 312, un'ospite di mezzanotte.\n\nStanotte un cinema vuoto e un film che non si vede. Si ascolta.\n\nSonno Proibito, storie audio per adulti in italiano. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 07: Il film inizia quando chiudi gli occhi."
+ },
+ {
+  "id": "giorno-07-storia1",
+  "dueAt": "2026-12-22T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-07/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 07",
+  "altText": "Ultimo spettacolo.\nFila in fondo?"
+ },
+ {
+  "id": "giorno-07-reel",
+  "dueAt": "2026-12-22T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-07/reel.mp4",
+  "kind": "video",
+  "text": "Il film inizia quando chiudi gli occhi.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-07-storia2",
+  "dueAt": "2026-12-22T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-07/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 07",
+  "altText": "Il film inizia ora ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st07"
+ },
+ {
+  "id": "giorno-08-post",
+  "dueAt": "2026-12-23T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-08/post.jpg",
+  "kind": "image",
+  "text": "Isolati dalla neve, in una baita sulle Dolomiti. Il telefono non prende, il fuoco sì.\n\nNuova storia di Natale su Sonno Proibito. La trovi nel bot Telegram, link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 08: Fuori nevica. Dentro nessuno ha fretta."
+ },
+ {
+  "id": "giorno-08-storia1",
+  "dueAt": "2026-12-23T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-08/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 08",
+  "altText": "Bloccato in baita\ncon chi?"
+ },
+ {
+  "id": "giorno-08-reel",
+  "dueAt": "2026-12-23T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-08/reel.mp4",
+  "kind": "video",
+  "text": "Fuori nevica. Dentro nessuno ha fretta.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-08-storia2",
+  "dueAt": "2026-12-23T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-08/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 08",
+  "altText": "Sotto la coperta ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st08"
+ },
+ {
+  "id": "giorno-09-post",
+  "dueAt": "2026-12-24T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-09/post.jpg",
+  "kind": "image",
+  "text": "Il regalo più sottovalutato di dicembre: una notte di sonno vero.\n\nSonno Proibito si regala anche: un mese di storie audio sussurrate, in italiano, una nuova ogni settimana. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 09: Il regalo si apre piano."
+ },
+ {
+  "id": "giorno-09-storia1",
+  "dueAt": "2026-12-24T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-09/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 09",
+  "altText": "Cosa vorresti\ntrovare sotto l'albero?"
+ },
+ {
+  "id": "giorno-09-reel",
+  "dueAt": "2026-12-24T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-09/reel.mp4",
+  "kind": "video",
+  "text": "Il regalo si apre piano.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-09-storia2",
+  "dueAt": "2026-12-24T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-09/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 09",
+  "altText": "Scarta piano ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st09"
+ },
+ {
+  "id": "giorno-10-post",
+  "dueAt": "2026-12-25T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-10/post.jpg",
+  "kind": "image",
+  "text": "Vigilia di Natale. Venezia, nebbia sul Canal Grande, una candela alla finestra.\n\nStanotte la storia di Natale è dedicata a chi resta sveglio. Link in bio.\n\nBuona vigilia da Sonno Proibito.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 10: La vigilia, a Venezia, si aspetta in silenzio."
+ },
+ {
+  "id": "giorno-10-storia1",
+  "dueAt": "2026-12-25T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-10/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 10",
+  "altText": "Vigilia:\nsveglio fino a tardi?"
+ },
+ {
+  "id": "giorno-10-reel",
+  "dueAt": "2026-12-25T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-10/reel.mp4",
+  "kind": "video",
+  "text": "La vigilia, a Venezia, si aspetta in silenzio.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-10-storia2",
+  "dueAt": "2026-12-25T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-10/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 10",
+  "altText": "Candela accesa.\nSali ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st10"
+ },
+ {
+  "id": "giorno-11-post",
+  "dueAt": "2026-12-26T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-11/post.jpg",
+  "kind": "image",
+  "text": "Dopo il pranzo, i parenti, le telefonate: la notte di Natale è finalmente tua.\n\nUna storia, una voce, gli occhi chiusi. Sonno Proibito, link in bio.\n\nBuon Natale.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 11: Buon Natale. Adesso dormi."
+ },
+ {
+  "id": "giorno-11-storia1",
+  "dueAt": "2026-12-26T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-11/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 11",
+  "altText": "Il momento migliore\ndel Natale?"
+ },
+ {
+  "id": "giorno-11-reel",
+  "dueAt": "2026-12-26T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-11/reel.mp4",
+  "kind": "video",
+  "text": "Buon Natale. Adesso dormi.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-11-storia2",
+  "dueAt": "2026-12-26T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-11/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 11",
+  "altText": "Adesso è tuo ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st11"
+ },
+ {
+  "id": "giorno-12-post",
+  "dueAt": "2026-12-27T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-12/post.jpg",
+  "kind": "image",
+  "text": "Alcune storie hanno un odore. Questa sa di vaniglia, legno e qualcosa che non sai dire.\n\nSonno Proibito: storie che si ascoltano con tutti i sensi. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 12: Certi profumi si ricordano a occhi chiusi."
+ },
+ {
+  "id": "giorno-12-storia1",
+  "dueAt": "2026-12-27T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-12/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 12",
+  "altText": "Il profumo che\nnon dimentichi?"
+ },
+ {
+  "id": "giorno-12-reel",
+  "dueAt": "2026-12-27T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-12/reel.mp4",
+  "kind": "video",
+  "text": "Certi profumi si ricordano a occhi chiusi.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-12-storia2",
+  "dueAt": "2026-12-27T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-12/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 12",
+  "altText": "Respira e ascolta ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st12"
+ },
+ {
+  "id": "giorno-13-post",
+  "dueAt": "2026-12-28T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-13/post.jpg",
+  "kind": "image",
+  "text": "Al ballo in maschera nessuno è sé stesso. Ed è proprio questo il punto.\n\nNuova storia nell'archivio di Sonno Proibito. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 13: Con la maschera si può dire tutto."
+ },
+ {
+  "id": "giorno-13-storia1",
+  "dueAt": "2026-12-28T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-13/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 13",
+  "altText": "Con la maschera\ndiresti cosa?"
+ },
+ {
+  "id": "giorno-13-reel",
+  "dueAt": "2026-12-28T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-13/reel.mp4",
+  "kind": "video",
+  "text": "Con la maschera si può dire tutto.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-13-storia2",
+  "dueAt": "2026-12-28T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-13/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 13",
+  "altText": "Ti aspetta in fondo\nal corridoio ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st13"
+ },
+ {
+  "id": "giorno-14-post",
+  "dueAt": "2026-12-29T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-14/post.jpg",
+  "kind": "image",
+  "text": "Non serve vedere. Serve immaginare.\n\nÈ la regola di ogni storia di Sonno Proibito: niente di esplicito, tutto suggerito. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 14: Il vapore nasconde quasi tutto."
+ },
+ {
+  "id": "giorno-14-storia1",
+  "dueAt": "2026-12-29T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-14/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 14",
+  "altText": "Vedere o\nimmaginare?"
+ },
+ {
+  "id": "giorno-14-reel",
+  "dueAt": "2026-12-29T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-14/reel.mp4",
+  "kind": "video",
+  "text": "Il vapore nasconde quasi tutto.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-14-storia2",
+  "dueAt": "2026-12-29T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-14/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 14",
+  "altText": "Immagina ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st14"
+ },
+ {
+  "id": "giorno-15-post",
+  "dueAt": "2026-12-30T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-15/post.jpg",
+  "kind": "image",
+  "text": "Una terrazza su Roma, una giacca sulle spalle, un patto per l'anno nuovo.\n\nIl nostro proposito per il 2027: farti addormentare ogni sera con una storia diversa. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 15: L'ultima notte dell'anno si passa così."
+ },
+ {
+  "id": "giorno-15-storia1",
+  "dueAt": "2026-12-30T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-15/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 15",
+  "altText": "Il tuo proposito\nper il 2027?"
+ },
+ {
+  "id": "giorno-15-reel",
+  "dueAt": "2026-12-30T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-15/reel.mp4",
+  "kind": "video",
+  "text": "L'ultima notte dell'anno si passa così.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-15-storia2",
+  "dueAt": "2026-12-30T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-15/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 15",
+  "altText": "Inizia stanotte ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st15"
+ },
+ {
+  "id": "giorno-16-post",
+  "dueAt": "2026-12-31T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-16/post.jpg",
+  "kind": "image",
+  "text": "Il conto alla rovescia più rilassante che sentirai quest'anno.\n\nOgni storia di Sonno Proibito finisce con un conto da dieci a uno. Quasi nessuno arriva all'uno sveglio. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 16: Mancano pochi secondi. Non guardare l'orologio."
+ },
+ {
+  "id": "giorno-16-storia1",
+  "dueAt": "2026-12-31T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-16/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 16",
+  "altText": "Arrivi sveglio\nall'uno?"
+ },
+ {
+  "id": "giorno-16-reel",
+  "dueAt": "2026-12-31T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-16/reel.mp4",
+  "kind": "video",
+  "text": "Mancano pochi secondi. Non guardare l'orologio.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-16-storia2",
+  "dueAt": "2026-12-31T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-16/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 16",
+  "altText": "Contiamo insieme ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st16"
+ },
+ {
+  "id": "giorno-17-post",
+  "dueAt": "2027-01-01T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-17/post.jpg",
+  "kind": "image",
+  "text": "Buon anno da Sonno Proibito.\n\nSe stanotte i fuochi non ti fanno dormire, c'è una voce che ti aspetta. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 17: Fuori festeggiano. Qui c'è silenzio."
+ },
+ {
+  "id": "giorno-17-storia1",
+  "dueAt": "2027-01-01T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-17/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 17",
+  "altText": "Capodanno:\nfesta o divano?"
+ },
+ {
+  "id": "giorno-17-reel",
+  "dueAt": "2027-01-01T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-17/reel.mp4",
+  "kind": "video",
+  "text": "Fuori festeggiano. Qui c'è silenzio.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-17-storia2",
+  "dueAt": "2027-01-01T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-17/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 17",
+  "altText": "Il tuo anno\ncomincia piano ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st17"
+ },
+ {
+  "id": "giorno-18-post",
+  "dueAt": "2027-01-02T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-18/post.jpg",
+  "kind": "image",
+  "text": "Primo gennaio: il giorno ufficiale per restare a letto.\n\nE stasera, se il sonno non arriva, c'è Sonno Proibito. Prima storia gratis su Telegram, link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 18: Primo giorno dell'anno. Nessuna sveglia."
+ },
+ {
+  "id": "giorno-18-storia1",
+  "dueAt": "2027-01-02T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-18/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 18",
+  "altText": "Ti sei già\nalzato?"
+ },
+ {
+  "id": "giorno-18-reel",
+  "dueAt": "2027-01-02T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-18/reel.mp4",
+  "kind": "video",
+  "text": "Primo giorno dell'anno. Nessuna sveglia.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-18-storia2",
+  "dueAt": "2027-01-02T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-18/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 18",
+  "altText": "Resta ancora un po' ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st18"
+ },
+ {
+  "id": "giorno-19-post",
+  "dueAt": "2027-01-03T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-19/post.jpg",
+  "kind": "image",
+  "text": "Da piccoli ci leggevano le favole per farci dormire. Poi siamo cresciuti, e nessuno ce le ha più lette.\n\nSonno Proibito è questo: storie della buonanotte, per adulti. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 19: Ti leggo una storia. Una di quelle vere."
+ },
+ {
+  "id": "giorno-19-storia1",
+  "dueAt": "2027-01-03T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-19/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 19",
+  "altText": "L'ultima volta che\nqualcuno ti ha letto\nuna storia?"
+ },
+ {
+  "id": "giorno-19-reel",
+  "dueAt": "2027-01-03T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-19/reel.mp4",
+  "kind": "video",
+  "text": "Ti leggo una storia. Una di quelle vere.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-19-storia2",
+  "dueAt": "2027-01-03T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-19/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 19",
+  "altText": "Stanotte leggo io ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st19"
+ },
+ {
+  "id": "giorno-20-post",
+  "dueAt": "2027-01-04T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-20/post.jpg",
+  "kind": "image",
+  "text": "Pioggia sui vetri, coperta, cuffie. La combinazione perfetta.\n\nStanotte una storia nuova su Sonno Proibito. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 20: Piove. È la notte giusta."
+ },
+ {
+  "id": "giorno-20-storia1",
+  "dueAt": "2027-01-04T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-20/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 20",
+  "altText": "Pioggia:\nti rilassa o no?"
+ },
+ {
+  "id": "giorno-20-reel",
+  "dueAt": "2027-01-04T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-20/reel.mp4",
+  "kind": "video",
+  "text": "Piove. È la notte giusta.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-20-storia2",
+  "dueAt": "2027-01-04T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-20/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 20",
+  "altText": "Resta qui ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st20"
+ },
+ {
+  "id": "giorno-21-post",
+  "dueAt": "2027-01-05T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-21/post.jpg",
+  "kind": "image",
+  "text": "Una chiave, una porta, una storia che si apre solo a occhi chiusi.\n\nL'archivio di Sonno Proibito si sblocca con l'abbonamento. La prima storia invece è gratis. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 21: Questa chiave apre una sola porta."
+ },
+ {
+  "id": "giorno-21-storia1",
+  "dueAt": "2027-01-05T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-21/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 21",
+  "altText": "Quale porta\napriresti?"
+ },
+ {
+  "id": "giorno-21-reel",
+  "dueAt": "2027-01-05T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-21/reel.mp4",
+  "kind": "video",
+  "text": "Questa chiave apre una sola porta.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-21-storia2",
+  "dueAt": "2027-01-05T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-21/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 21",
+  "altText": "La chiave è tua ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st21"
+ },
+ {
+  "id": "giorno-22-post",
+  "dueAt": "2027-01-06T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-22/post.jpg",
+  "kind": "image",
+  "text": "Alcune cose si possono dire solo all'orecchio.\n\nSonno Proibito si ascolta in cuffia, al buio. Il resto è un segreto. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 22: Te lo dico all'orecchio."
+ },
+ {
+  "id": "giorno-22-storia1",
+  "dueAt": "2027-01-06T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-22/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 22",
+  "altText": "Cosa ti fa venire\ni brividi?"
+ },
+ {
+  "id": "giorno-22-reel",
+  "dueAt": "2027-01-06T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-22/reel.mp4",
+  "kind": "video",
+  "text": "Te lo dico all'orecchio.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-22-storia2",
+  "dueAt": "2027-01-06T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-22/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 22",
+  "altText": "Te lo dico all'orecchio ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st22"
+ },
+ {
+  "id": "giorno-23-post",
+  "dueAt": "2027-01-07T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-23/post.jpg",
+  "kind": "image",
+  "text": "Il segreto di una buona storia è il ritmo: lento, con pause lunghe, senza fretta.\n\nSonno Proibito, storie audio per adulti in italiano. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 23: Una nota alla volta. Lentamente."
+ },
+ {
+  "id": "giorno-23-storia1",
+  "dueAt": "2027-01-07T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-23/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 23",
+  "altText": "Che musica ascolti\nper dormire?"
+ },
+ {
+  "id": "giorno-23-reel",
+  "dueAt": "2027-01-07T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-23/reel.mp4",
+  "kind": "video",
+  "text": "Una nota alla volta. Lentamente.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-23-storia2",
+  "dueAt": "2027-01-07T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-23/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 23",
+  "altText": "Una nota alla volta ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st23"
+ },
+ {
+  "id": "giorno-24-post",
+  "dueAt": "2027-01-08T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-24/post.jpg",
+  "kind": "image",
+  "text": "Costiera amalfitana, di notte, una strada che non è sulle mappe.\n\nOgni storia di Sonno Proibito è un viaggio. Lo fai a occhi chiusi. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 24: Guida tu. Io ti racconto la strada."
+ },
+ {
+  "id": "giorno-24-storia1",
+  "dueAt": "2027-01-08T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-24/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 24",
+  "altText": "Mare o montagna\nper la storia di stanotte?"
+ },
+ {
+  "id": "giorno-24-reel",
+  "dueAt": "2027-01-08T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-24/reel.mp4",
+  "kind": "video",
+  "text": "Guida tu. Io ti racconto la strada.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-24-storia2",
+  "dueAt": "2027-01-08T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-24/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 24",
+  "altText": "Partiamo ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st24"
+ },
+ {
+  "id": "giorno-25-post",
+  "dueAt": "2027-01-09T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-25/post.jpg",
+  "kind": "image",
+  "text": "Dietro le quinte, dopo lo spettacolo, quando le luci si spengono una alla volta.\n\nNuova storia su Sonno Proibito. Sempre suggerita, mai esplicita. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 25: Mi aiuti con la zip?"
+ },
+ {
+  "id": "giorno-25-storia1",
+  "dueAt": "2027-01-09T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-25/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 25",
+  "altText": "Aiuteresti\ncon la zip?"
+ },
+ {
+  "id": "giorno-25-reel",
+  "dueAt": "2027-01-09T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-25/reel.mp4",
+  "kind": "video",
+  "text": "Mi aiuti con la zip?\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-25-storia2",
+  "dueAt": "2027-01-09T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-25/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 25",
+  "altText": "Le luci si spengono ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st25"
+ },
+ {
+  "id": "giorno-26-post",
+  "dueAt": "2027-01-10T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-26/post.jpg",
+  "kind": "image",
+  "text": "Gennaio fuori, agosto dentro. Stanotte la storia ti porta in una masseria siciliana.\n\nSonno Proibito: un posto diverso ogni notte. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 26: D'estate, in Sicilia, si dorme tardi."
+ },
+ {
+  "id": "giorno-26-storia1",
+  "dueAt": "2027-01-10T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-26/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 26",
+  "altText": "Se potessi essere\naltrove stanotte?"
+ },
+ {
+  "id": "giorno-26-reel",
+  "dueAt": "2027-01-10T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-26/reel.mp4",
+  "kind": "video",
+  "text": "D'estate, in Sicilia, si dorme tardi.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-26-storia2",
+  "dueAt": "2027-01-10T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-26/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 26",
+  "altText": "Seguila ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st26"
+ },
+ {
+  "id": "giorno-27-post",
+  "dueAt": "2027-01-11T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-27/post.jpg",
+  "kind": "image",
+  "text": "Una camicia troppo grande, una voce che si prende tutto.\n\nSonno Proibito ti accompagna fino al sonno, una storia alla volta. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 27: Questa camicia era tua."
+ },
+ {
+  "id": "giorno-27-storia1",
+  "dueAt": "2027-01-11T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-27/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 27",
+  "altText": "Le rubano anche\na te le camicie?"
+ },
+ {
+  "id": "giorno-27-reel",
+  "dueAt": "2027-01-11T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-27/reel.mp4",
+  "kind": "video",
+  "text": "Questa camicia era tua.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-27-storia2",
+  "dueAt": "2027-01-11T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-27/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 27",
+  "altText": "Ascoltala ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st27"
+ },
+ {
+  "id": "giorno-28-post",
+  "dueAt": "2027-01-12T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-28/post.jpg",
+  "kind": "image",
+  "text": "Candele, acqua calda, nessuna fretta.\n\nSonno Proibito è il rituale della sera per chi ha smesso di scrollare fino all'una. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte",
+  "altText": "Sonno Proibito, notte 28: L'acqua è ancora calda. Resta."
+ },
+ {
+  "id": "giorno-28-storia1",
+  "dueAt": "2027-01-12T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-28/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 28",
+  "altText": "Il tuo rituale\nprima di dormire?"
+ },
+ {
+  "id": "giorno-28-reel",
+  "dueAt": "2027-01-12T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-28/reel.mp4",
+  "kind": "video",
+  "text": "L'acqua è ancora calda. Resta.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte"
+ },
+ {
+  "id": "giorno-28-storia2",
+  "dueAt": "2027-01-12T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-28/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 28",
+  "altText": "Cambialo stanotte ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st28"
+ },
+ {
+  "id": "giorno-29-post",
+  "dueAt": "2027-01-13T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-29/post.jpg",
+  "kind": "image",
+  "text": "Ogni sera alla stessa ora, una storia nuova ti aspetta su Telegram.\n\nUn mese di Sonno Proibito: grazie a chi ascolta. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia",
+  "altText": "Sonno Proibito, notte 29: Ti stavo aspettando."
+ },
+ {
+  "id": "giorno-29-storia1",
+  "dueAt": "2027-01-13T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-29/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 29",
+  "altText": "A che ora\nti addormenti?"
+ },
+ {
+  "id": "giorno-29-reel",
+  "dueAt": "2027-01-13T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-29/reel.mp4",
+  "kind": "video",
+  "text": "Ti stavo aspettando.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia"
+ },
+ {
+  "id": "giorno-29-storia2",
+  "dueAt": "2027-01-13T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-29/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 29",
+  "altText": "Ti stavo aspettando ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st29"
+ },
+ {
+  "id": "giorno-30-post",
+  "dueAt": "2027-01-14T13:00:00+01:00",
+  "type": "post",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-30/post.jpg",
+  "kind": "image",
+  "text": "La recensione più bella che possiamo ricevere: «non so come finisce».\n\nVuol dire che hai dormito. Sonno Proibito, prima storia gratis su Telegram. Link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia",
+  "altText": "Sonno Proibito, notte 30: Non ricordi la fine. È normale."
+ },
+ {
+  "id": "giorno-30-storia1",
+  "dueAt": "2027-01-14T20:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-30/storia-1-teaser.jpg",
+  "kind": "image",
+  "text": "Storia teaser giorno 30",
+  "altText": "Arrivi mai alla fine\ndi una storia?"
+ },
+ {
+  "id": "giorno-30-reel",
+  "dueAt": "2027-01-14T21:30:00+01:00",
+  "type": "reel",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-30/reel.mp4",
+  "kind": "video",
+  "text": "Non ricordi la fine. È normale.\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio.\n\nSolo maggiorenni · 18+ · Voce generata con AI\n\n#sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia"
+ },
+ {
+  "id": "giorno-30-storia2",
+  "dueAt": "2027-01-14T23:00:00+01:00",
+  "type": "story",
+  "asset": "https://raw.githubusercontent.com/enricorizz/ssh-ed25519-AAAAC3NzaC1lZDI1NTE5AAAAIDMV3ifwxPzvqNA4Tf-vqNpuLY1veBfRLtJzN8iZSi3k-/claude/project-thread-cd98ln/instagram/giorni/giorno-30/storia-2-link.jpg",
+  "kind": "image",
+  "text": "Storia link giorno 30",
+  "altText": "Ricominciamo ↓",
+  "link": "https://t.me/sonnoproibito_bot?start=ig_st30"
+ }
+]
