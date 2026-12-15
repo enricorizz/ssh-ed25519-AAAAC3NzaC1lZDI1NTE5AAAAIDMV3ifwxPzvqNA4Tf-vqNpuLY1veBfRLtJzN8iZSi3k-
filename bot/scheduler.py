@@ -1,18 +1,20 @@
-"""Appuntamento serale: alle 23:00 (ora italiana) avvisa gli abbonati della storia nuova
-e manda un solo promemoria a chi ha ascoltato la storia gratis senza abbonarsi."""
+"""Appuntamento serale: alle 23:00 (ora italiana) avvisa gli abbonati della storia nuova,
+manda un solo promemoria a chi ha ascoltato la storia gratis senza abbonarsi, un solo
+messaggio "torna" agli ex abbonati e annuncia le storie nuove nel canale pubblico."""
 
 import asyncio
 import logging
 from datetime import datetime, timedelta
+from html import escape
 from zoneinfo import ZoneInfo
 
 from aiogram import Bot
-from aiogram.exceptions import TelegramForbiddenError, TelegramRetryAfter
 
 from . import texts as T
 from .config import Config
 from .db import DB
-from .handlers import _kb, subscribe_kb
+from .handlers import _kb, bot_username, subscribe_kb
+from .send import safe_send as _safe_send
 
 log = logging.getLogger(__name__)
 
@@ -26,24 +28,30 @@ def seconds_until(hour: int, tz: str, now: datetime | None = None) -> float:
     return (target - now).total_seconds()
 
 
-async def _safe_send(bot: Bot, db: DB, uid: int, text: str, **kw) -> bool:
-    for _ in range(3):
+async def announce_in_channel(bot: Bot, db: DB, cfg: Config) -> int:
+    """Pubblica nel canale pubblico la locandina testuale di ogni storia appena uscita."""
+    if not cfg.channel_id:
+        return 0
+    link = f"https://t.me/{await bot_username(bot, cfg)}?start=canale"
+    done = 0
+    for story in db.to_announce():
         try:
-            await bot.send_message(uid, text, **kw)
-            return True
-        except TelegramForbiddenError:
-            db.set_user(uid, blocked=1)  # ha bloccato il bot: non insistiamo
-            return False
-        except TelegramRetryAfter as e:
-            await asyncio.sleep(e.retry_after)
+            await bot.send_message(
+                cfg.channel_id,
+                T.CHANNEL_NEW_STORY.format(title=escape(story.title), teaser=escape(story.teaser)),
+                reply_markup=_kb([(T.BTN_CHANNEL_LISTEN, "url:" + link)]),
+            )
         except Exception:
-            log.exception("invio a %s fallito", uid)
-            return False
-    return False
+            log.exception("annuncio nel canale fallito (il bot e' amministratore del canale?)")
+            return done
+        db.mark_announced(story.slug)
+        done += 1
+    return done
 
 
 async def nightly_round(bot: Bot, db: DB, cfg: Config) -> tuple[int, int]:
     sent = nudged = 0
+    await announce_in_channel(bot, db, cfg)
     for uid in db.active_subscribers():
         story = db.next_unheard(uid)
         if story is None:
@@ -56,6 +64,10 @@ async def nightly_round(bot: Bot, db: DB, cfg: Config) -> tuple[int, int]:
     for uid in db.to_nudge():
         db.set_user(uid, nudged=1)
         nudged += await _safe_send(bot, db, uid, T.NUDGE, reply_markup=sub_kb)
+        await asyncio.sleep(0.05)
+    for uid in db.to_winback():
+        db.set_user(uid, winback_sent=1)
+        await _safe_send(bot, db, uid, T.WINBACK, reply_markup=sub_kb)
         await asyncio.sleep(0.05)
     return sent, nudged
 
