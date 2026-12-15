@@ -18,6 +18,8 @@ Il treno delle 23:40 attraversa le Alpi mentre tu ti addormenti.
 
 Cuffie, luce spenta. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -49,6 +51,8 @@ Niente musica di sottofondo da spa, niente «respira profondamente».
 Una voce italiana, bassa, lenta, che ti racconta una storia finché la stanza scompare.
 
 Sonno Proibito è su Telegram. La prima storia è gratis, link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -82,6 +86,8 @@ Sul lago di Como c'è una villa dove non si fanno domande.
 
 Il resto lo immagini tu. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia
@@ -113,6 +119,8 @@ Stanza 312. Un hotel che forse non esiste, un corridoio troppo silenzioso, una p
 Su Sonno Proibito ogni storia si ferma un attimo prima. Il resto succede quando ti addormenti.
 
 Link in bio, prima storia gratis.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -146,6 +154,8 @@ C'è un'ospite che arriva solo a mezzanotte. Non porta niente, non chiede niente
 
 Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -177,6 +187,8 @@ Il trucco è uno solo: le cuffie.
 Con le cuffie la voce di Sonno Proibito non è più nella stanza. È accanto a te.
 
 Prova stanotte la prima storia, è gratis. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -210,6 +222,8 @@ Stanotte un cinema vuoto e un film che non si vede. Si ascolta.
 
 Sonno Proibito, storie audio per adulti in italiano. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -240,6 +254,8 @@ Isolati dalla neve, in una baita sulle Dolomiti. Il telefono non prende, il fuoc
 
 Nuova storia di Natale su Sonno Proibito. La trovi nel bot Telegram, link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -269,6 +285,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Il regalo più sottovalutato di dicembre: una notte di sonno vero.
 
 Sonno Proibito si regala anche: un mese di storie audio sussurrate, in italiano, una nuova ogni settimana. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -302,6 +320,8 @@ Stanotte la storia di Natale è dedicata a chi resta sveglio. Link in bio.
 
 Buona vigilia da Sonno Proibito.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -334,6 +354,8 @@ Una storia, una voce, gli occhi chiusi. Sonno Proibito, link in bio.
 
 Buon Natale.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -363,6 +385,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Alcune storie hanno un odore. Questa sa di vaniglia, legno e qualcosa che non sai dire.
 
 Sonno Proibito: storie che si ascoltano con tutti i sensi. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -394,6 +418,8 @@ Al ballo in maschera nessuno è sé stesso. Ed è proprio questo il punto.
 
 Nuova storia nell'archivio di Sonno Proibito. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -423,6 +449,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Non serve vedere. Serve immaginare.
 
 È la regola di ogni storia di Sonno Proibito: niente di esplicito, tutto suggerito. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -454,6 +482,8 @@ Una terrazza su Roma, una giacca sulle spalle, un patto per l'anno nuovo.
 
 Il nostro proposito per il 2027: farti addormentare ogni sera con una storia diversa. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia
@@ -483,6 +513,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Il conto alla rovescia più rilassante che sentirai quest'anno.
 
 Ogni storia di Sonno Proibito finisce con un conto da dieci a uno. Quasi nessuno arriva all'uno sveglio. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -514,6 +546,8 @@ Buon anno da Sonno Proibito.
 
 Se stanotte i fuochi non ti fanno dormire, c'è una voce che ti aspetta. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -543,6 +577,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Primo gennaio: il giorno ufficiale per restare a letto.
 
 E stasera, se il sonno non arriva, c'è Sonno Proibito. Prima storia gratis su Telegram, link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -574,6 +610,8 @@ Da piccoli ci leggevano le favole per farci dormire. Poi siamo cresciuti, e ness
 
 Sonno Proibito è questo: storie della buonanotte, per adulti. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -603,6 +641,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Pioggia sui vetri, coperta, cuffie. La combinazione perfetta.
 
 Stanotte una storia nuova su Sonno Proibito. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -634,6 +674,8 @@ Una chiave, una porta, una storia che si apre solo a occhi chiusi.
 
 L'archivio di Sonno Proibito si sblocca con l'abbonamento. La prima storia invece è gratis. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia
@@ -663,6 +705,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Alcune cose si possono dire solo all'orecchio.
 
 Sonno Proibito si ascolta in cuffia, al buio. Il resto è un segreto. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -694,6 +738,8 @@ Il segreto di una buona storia è il ritmo: lento, con pause lunghe, senza frett
 
 Sonno Proibito, storie audio per adulti in italiano. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -723,6 +769,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Costiera amalfitana, di notte, una strada che non è sulle mappe.
 
 Ogni storia di Sonno Proibito è un viaggio. Lo fai a occhi chiusi. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -754,6 +802,8 @@ Dietro le quinte, dopo lo spettacolo, quando le luci si spengono una alla volta.
 
 Nuova storia su Sonno Proibito. Sempre suggerita, mai esplicita. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #audiostorie #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte
@@ -783,6 +833,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Gennaio fuori, agosto dentro. Stanotte la storia ti porta in una masseria siciliana.
 
 Sonno Proibito: un posto diverso ogni notte. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -814,6 +866,8 @@ Una camicia troppo grande, una voce che si prende tutto.
 
 Sonno Proibito ti accompagna fino al sonno, una storia alla volta. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #storieaudio #dormiremeglio #audiolibri #asmritalia #notte #racconti #telegramitalia
@@ -843,6 +897,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 Candele, acqua calda, nessuna fretta.
 
 Sonno Proibito è il rituale della sera per chi ha smesso di scrollare fino all'una. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 
@@ -874,6 +930,8 @@ Ogni sera alla stessa ora, una storia nuova ti aspetta su Telegram.
 
 Un mese di Sonno Proibito: grazie a chi ascolta. Link in bio.
 
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
+
 Solo maggiorenni · 18+ · Voce generata con AI
 
 #sonnoproibito #nonriescoadormire #audioracconti #relaxitalia #asmr #storiedellanotte #cuffie #italia
@@ -903,6 +961,8 @@ Solo maggiorenni · 18+ · Voce generata con AI
 La recensione più bella che possiamo ricevere: «non so come finisce».
 
 Vuol dire che hai dormito. Sonno Proibito, prima storia gratis su Telegram. Link in bio.
+
+Su Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito
 
 Solo maggiorenni · 18+ · Voce generata con AI
 

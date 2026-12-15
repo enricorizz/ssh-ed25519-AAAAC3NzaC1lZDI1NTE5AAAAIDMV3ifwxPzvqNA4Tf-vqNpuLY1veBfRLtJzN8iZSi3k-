@@ -1,5 +1,6 @@
 import piano, datetime, json
 base=datetime.date(2026,12,16)
+CH="\n\nSu Telegram c'è anche il canale gratuito: @Sonnoipnoticoproibito"
 FOOT="\n\nSolo maggiorenni · 18+ · Voce generata con AI"
 mesi=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']
 gg=['lun','mar','mer','gio','ven','sab','dom']
@@ -10,7 +11,7 @@ md=["# Sonno Proibito · Instagram, 30 giorni (16 dic 2026 – 14 gen 2027)\n",
 plan=[]
 for i,d in enumerate(piano.DAYS):
     n=i+1; day=base+datetime.timedelta(days=i); tag=piano.HASHTAGS[i%3]
-    post=d['cap']+FOOT+"\n\n"+tag
+    post=d['cap']+CH+FOOT+"\n\n"+tag
     reel=f"{d['sub']}\n\nAlza il volume, metti le cuffie. La prima storia completa è gratis: link in bio."+FOOT+"\n\n"+tag
     folder=f'/mnt/project-files/instagram-30-giorni/giorno-{n:02d}/'
     open(folder+'didascalia-post.txt','w').write(post)
