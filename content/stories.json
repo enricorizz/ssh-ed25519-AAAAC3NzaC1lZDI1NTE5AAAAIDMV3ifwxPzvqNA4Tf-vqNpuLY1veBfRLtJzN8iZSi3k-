@@ -1,5 +1,5 @@
 {
-  "_nota": "Catalogo delle storie. Una storia appare nel bot solo se ha un file audio (o e' stata caricata dall'admin con #storia) e se publish_at (unix time) e' passato. Le storie senza 'audio' hanno solo il copione in content/scripts/ e restano nascoste finche' non vengono narrate. publish_at in Europe/Rome: Villa subito, Room 312 gio 17/12 23:00, L'ospite sab 19/12 23:00. Il Treno ha un nuovo nome file (-v2) perche' cosi' il bot scarta il file_id Telegram della vecchia narrazione.",
+  "_nota": "Catalogo delle storie. Una storia appare nel bot solo se ha un file audio (o e' stata caricata dall'admin con #storia) e se publish_at (unix time) e' passato. Le storie senza 'audio' hanno solo il copione in content/scripts/ e restano nascoste finche' non vengono narrate. publish_at in Europe/Rome: Villa subito, Room 312 gio 17/12 23:00, L'ospite sab 19/12 23:00. Il Treno ha un nuovo nome file (-v2) perche' cosi' il bot scarta il file_id Telegram della vecchia narrazione. Il faro mar 22/12 23:00, Le terme di mezzanotte ven 25/12 23:00.",
   "stories": [
     {
       "slug": "il-treno-delle-2340",
@@ -35,6 +35,24 @@
       "audio": "audio/l-ospite-di-mezzanotte.mp3",
       "duration": 1196,
       "publish_at": 1797717600,
+      "free": false
+    },
+    {
+      "slug": "il-faro",
+      "title": "Il faro",
+      "teaser": "Una notte di vento sull'ultima scogliera, una luce che gira, e una guardiana che ti aspettava.",
+      "audio": "audio/il-faro.mp3",
+      "duration": 1196,
+      "publish_at": 1797976800,
+      "free": false
+    },
+    {
+      "slug": "le-terme-di-mezzanotte",
+      "title": "Le terme di mezzanotte",
+      "teaser": "Un borgo di pietra nella neve, una vasca d'acqua calda sotto le stelle, e nessuno tranne voi due.",
+      "audio": "audio/le-terme-di-mezzanotte.mp3",
+      "duration": 1196,
+      "publish_at": 1798236000,
       "free": false
     }
   ]
