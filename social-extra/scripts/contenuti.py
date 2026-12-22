@@ -123,7 +123,7 @@ DAYS = {
  stories=[
   dict(t="10:30", big="Montagna\no mare?", small="per dormire, scegli: rispondimi in DM"),
   dict(t="13:30", big="Dormi con\nle calze\no senza?", small="scrivimelo, sono curiosa"),
-  dict(t="17:00", big="Stasera\nnevica\nsulle Dolomiti.", small="prima storia gratis · link in bio"),
+  dict(t="17:00", big="Stasera\nnevica\nsulle Dolomiti.", small="ascolta stanotte · link in bio"),
  ]),
 "1224": dict(
  reels=[
@@ -153,6 +153,6 @@ DAYS = {
  stories=[
   dict(t="10:30", big="Pandoro\no panettone?", small="la domanda più importante: rispondimi in DM"),
   dict(t="13:30", big="Regali già fatti\no tutto all'ultimo?", small="scrivimelo, non lo dico a nessuno"),
-  dict(t="17:00", big="Stanotte\nil regalo\nsi apre piano.", small="prima storia gratis · link in bio"),
+  dict(t="17:00", big="Stanotte\nil regalo\nsi apre piano.", small="ascolta stanotte · link in bio"),
  ]),
 }

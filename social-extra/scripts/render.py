@@ -88,7 +88,7 @@ def reel(d,i,r,wav,tmp):
         dt=dur*len(c)/L; im=Image.new('RGBA',(W,H),(0,0,0,0))
         lines_block(im,wrap(c,fnt(SI,64),900),fnt(SI,64),1380,CREAM); p=f'{tmp}/s{k}.png'; im.save(p); subs.append((p,t,t+dt)); t+=dt
     im=Image.new('RGBA',(W,H),(8,6,10,235)); brand(im,640)
-    lines_block(im,'La prima storia\nè gratis.',fnt(SI,86),830,CREAM)
+    lines_block(im,'Stanotte la storia\ncontinua al buio.',fnt(SI,86),830,CREAM)
     shadow(im,(540,1030),'link in bio · bot Telegram',fnt(SANS,34),GREY,3)
     shadow(im,(540,1090),'@sonnoproibito_bot',fnt(SANS,34),GOLD,3)
     shadow(im,(540,1700),'solo maggiorenni · 18+ · voce generata con AI',fnt(SANS,26),GREY,3)
