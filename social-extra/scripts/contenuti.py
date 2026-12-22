@@ -102,7 +102,7 @@ DAYS = {
        cap="Fuori fa freddo. Resta ancora un minuto sotto le coperte.\n\nStasera la storia ci porta in una baita, mentre nevica."),
   dict(t="13:00", sub="Una baita, la neve, il telefono che non prende.",
        vo="[whispering] Immagina una baita sulle Dolomiti. La neve ha chiuso la strada. Il telefono non prende. C'è solo il fuoco che scoppietta... e qualcuno che si siede accanto a te.",
-       cap="Una baita sulle Dolomiti, la strada chiusa dalla neve, il telefono che non prende.\n\nStasera alle 21:30, la storia di Natale."),
+       cap="Una baita sulle Dolomiti, la strada chiusa dalla neve, il telefono che non prende.\n\nStasera, la storia di Natale."),
   dict(t="17:30", sub="Il trucco delle calze di lana.",
        vo="[softly] Un trucco che pochi conoscono. Piedi caldi, sonno più veloce. Calze di lana, coperta pesante... Il corpo capisce che è ora di lasciarsi andare. Al resto penso io.",
        cap="Il trucco che pochi conoscono: piedi caldi, sonno più veloce.\n\nCalze di lana, coperta pesante, cuffie. Al resto pensa la voce."),
@@ -118,7 +118,7 @@ DAYS = {
   dict(t="18:00", q="Nessun segnale.\nNessuna fretta.\nSolo tu.",
        cap="Nessun segnale. Nessuna fretta. Solo tu.\n\nSu Sonno Proibito c'è anche una storia nuova: «Il faro»."),
   dict(t="21:00", q="Tra mezz'ora\nnevica\nnelle tue cuffie.",
-       cap="Tra mezz'ora nevica nelle tue cuffie.\n\nPrepara la coperta più pesante."),
+       cap="Stanotte nevica nelle tue cuffie.\n\nPrepara la coperta più pesante."),
  ],
  stories=[
   dict(t="10:30", big="Montagna\no mare?", small="per dormire, scegli: rispondimi in DM"),
