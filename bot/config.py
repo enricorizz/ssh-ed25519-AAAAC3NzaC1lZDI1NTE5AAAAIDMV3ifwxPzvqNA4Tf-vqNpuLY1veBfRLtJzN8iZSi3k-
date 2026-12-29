@@ -31,6 +31,8 @@ class Config:
     support_contact: str = ""
     bot_username: str = ""
     seller_info: str = ""
+    channel_id: str = ""     # @canale o id numerico: dove il bot annuncia le storie nuove
+    channel_url: str = ""    # link pubblico del canale, mostrato da /canale
 
 
 def load_config() -> Config:
@@ -51,4 +53,6 @@ def load_config() -> Config:
         support_contact=os.environ.get("SUPPORT_CONTACT", ""),
         bot_username=os.environ.get("BOT_USERNAME", ""),
         seller_info=os.environ.get("SELLER_INFO", ""),
+        channel_id=os.environ.get("CHANNEL_ID", "").strip(),
+        channel_url=os.environ.get("CHANNEL_URL", "").strip(),
     )

@@ -1,0 +1,164 @@
+{
+  "_nota": "Post del canale pubblico, pubblicati dal bot all'ora indicata (ora italiana) se CHANNEL_ID e' impostato. 'image' e' relativo a content/. I post scaduti da piu' di 6 ore all'avvio vengono saltati.",
+  "posts": [
+    {
+      "at": "2026-12-16 21:30",
+      "text": "🌙 <b>Benvenuto nel Diario notturno.</b>\n\nQui ogni sera alle 21:30 trovi un frammento: una frase, un luogo, una porta socchiusa. Le storie intere sono nel bot, e la prima è un regalo.\n\nTre regole: si ascolta a letto, con le cuffie, a luce spenta. Non si racconta a nessuno. Non si cerca il finale: il finale è il sonno.\n\n👉 Prima storia gratis: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post1-manifesto.jpg"
+    },
+    {
+      "at": "2026-12-17 21:30",
+      "text": "<b>Dietro la storia · Il treno delle 23:40</b>\n\nVolevo un luogo dove non si può scappare e non si vuole farlo. Una cabina di notte: il buio fuori, le Alpi che non vedi ma senti, il ritmo delle rotaie che fa da metronomo al respiro.\n\nPoi qualcuno bussa due volte. Piano.\n\nÈ la storia gratuita, la trovi qui: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-18 21:30",
+      "text": "«Due colpi leggeri. Non hai paura: sapevi che sarebbe successo.»\n\n<i>Il treno delle 23:40</i>\n\nStanotte, cuffie e luce spenta. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post2-citazione.jpg"
+    },
+    {
+      "at": "2026-12-19 21:30",
+      "text": "<b>Il catalogo</b>\n\nUn treno nella notte alpina. Una villa sul lago con una sola finestra accesa. Una stanza d'albergo a Parigi, la porta lasciata socchiusa. Una baita sotto la neve, e qualcuno che bussa.\n\nQuattro posti dove di giorno non vai. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post3-carosello-1.jpg"
+    },
+    {
+      "at": "2026-12-20 21:30",
+      "text": "<b>Votiamo.</b>\n\nLa prossima storia la scegliete voi. Tre luoghi, uno solo diventerà una notte:\n\n🏛 Un palazzo a Venezia, di notte\n❄️ Un ryokan in Giappone, sotto la neve\n🌊 Una cabina su una nave, in mare aperto\n\nSi vota nel bot, in anonimo: scrivi /vota a t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "poll": {
+        "question": "Dove vi porto la prossima volta?",
+        "options": [
+          "Un palazzo a Venezia, di notte",
+          "Un ryokan in Giappone, sotto la neve",
+          "Una cabina su una nave, in mare aperto"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-21 21:30",
+      "text": "«Gli alberi sono alti, scuri, e si chinano appena sopra di te, come per proteggerti.»\n\n<i>La villa sul lago</i>\n\nC'è un camino acceso in fondo al corridoio. Qualcuno ti aspetta da un po'.\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-22 21:30",
+      "text": "<b>Anteprima · La villa sul lago</b>\n\nIl pavimento di legno scricchiola sotto le scarpe. Una poltrona di velluto verde, girata verso il fuoco. Una voce che non alza mai il tono:\n\n«Hai fatto tardi. Il fuoco l'ho acceso due volte.»\n\nPer gli abbonati, nel bot. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-23 21:30",
+      "text": "Una domanda, prima di dormire.\n\nQuando non riesci a prendere sonno, cosa ti tiene sveglio?\n\n🌙 i pensieri\n🔥 la voglia di qualcosa che non c'è\n\nRispondi con una reazione. Nessuno vede chi sei.\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-24 21:30",
+      "text": "<b>La notte più lunga dell'anno è passata da poco.</b>\n\nStasera la casa è piena di voci. Poi, a una certa ora, resta solo la tua stanza.\n\nSe vuoi qualcuno che ti accompagni fino al sonno, la prima storia è un regalo: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-25 21:30",
+      "text": "Buon Natale da una voce che parla piano.\n\nStanotte niente fretta. Cuffie, coperta, luce spenta. Respira con me: dentro in quattro, fuori in sei.\n\nIl resto lo trovi qui: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-26 21:30",
+      "text": "<b>Dietro la storia · Room 312</b>\n\nUn albergo di Parigi anni Cinquanta. L'ascensore è una gabbia di ferro battuto che sale con un ronzio basso. La moquette rossa si mangia i passi.\n\nE la chiave che trovi in mano è tiepida, come se qualcuno l'avesse tenuta fino a un attimo fa.\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post3-carosello-3.jpg"
+    },
+    {
+      "at": "2026-12-27 21:30",
+      "text": "<b>Votazione chiusa</b>, e subito un'altra.\n\nIl luogo più votato diventerà una delle prossime storie: quando esce, lo riconoscerete.\n\nOra ditemi <b>chi vi aspetta</b>:\n• una sconosciuta che sa il vostro nome\n• una vecchia fiamma\n• una donna che non dice mai il suo nome\n\n/vota nel bot: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "poll": {
+        "question": "Chi vi aspetta?",
+        "options": [
+          "Una sconosciuta che sa il vostro nome",
+          "Una vecchia fiamma",
+          "Una donna che non dice mai il suo nome"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-28 21:30",
+      "text": "«Tende di velluto, chiuse. Un letto grande, rifatto con cura, il lenzuolo ripiegato come un invito.»\n\n<i>Room 312</i>\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-29 21:30",
+      "text": "<b>Anteprima · Room 312</b>\n\nTerzo piano. Il corridoio è lungo e silenzioso. In fondo, una porta non è chiusa del tutto: da lì esce una luce calda e un profumo che riconosci.\n\nPer gli abbonati, stanotte. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-30 21:30",
+      "text": "<b>Una cosa che pochi sanno.</b>\n\nNelle storie il conto alla rovescia, da dieci a uno, non è un vezzo. Rallenta il respiro, e il corpo segue. Quasi nessuno arriva a sentire il «Buonanotte» finale.\n\nTu ci arrivi? Rispondi con 🌙 se ti sei addormentato prima, 🔥 se eri ancora sveglio.\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2026-12-31 21:30",
+      "text": "<b>Ultima notte dell'anno.</b>\n\nC'è chi la passa fuori, chi a casa, chi da solo. Qualunque sia la tua, quando la festa finisce, ti aspetto qui.\n\nCuffie, luce spenta. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-01 21:30",
+      "text": "La prima notte dell'anno è la più silenziosa.\n\nSe hai fatto un proposito, ne aggiungo uno: dormire meglio. Un modo diverso per arrivarci è qui: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post2-citazione.jpg"
+    },
+    {
+      "at": "2027-01-02 21:30",
+      "text": "<b>Dove vorresti addormentarti?</b>\n\nUn faro durante una tempesta. Un vagone letto per Istanbul. Una terrazza a Capri d'estate.\n\nScrivimelo nel bot con /desiderio: è anonimo, leggo solo il testo. Una storia di questo mese nascerà da uno dei vostri desideri. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-03 21:30",
+      "text": "<b>Votiamo.</b>\n\nChe rumore volete sentire mentre vi addormentate?\n\n🌧 Pioggia sui vetri\n🌊 Mare di notte\n🔥 Fuoco nel camino\n\n/vota nel bot: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "poll": {
+        "question": "Che rumore volete sentire mentre vi addormentate?",
+        "options": [
+          "Pioggia sui vetri",
+          "Mare di notte",
+          "Fuoco nel camino"
+        ]
+      }
+    },
+    {
+      "at": "2027-01-04 21:30",
+      "text": "«Apri la porta, e una folata di aria fredda entra nella stanza, con qualche fiocco di neve.»\n\n<i>L'ospite di mezzanotte</i>\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-05 21:30",
+      "text": "<b>Anteprima · L'ospite di mezzanotte</b>\n\nUna baita isolata, la neve che cade da ore. Stai per addormentarti quando qualcuno bussa. Sulla soglia, una donna con il cappuccio alzato.\n\nLa sua voce la conosci già. L'hai sentita su un treno. In una villa sul lago.\n\nStanotte, per gli abbonati. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-06 21:30",
+      "text": "Le storie sono collegate.\n\nChi le ascolta in ordine se ne accorge alla quarta: è sempre lei. Cambia il luogo, cambia il cappotto, ma la voce resta la stessa.\n\nDa dove cominciare? Dal treno. È gratis: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-07 21:30",
+      "text": "🗝 <b>Le storie segrete</b>\n\nNon escono alle 23:00. L'abbonamento non le apre. Si aprono solo con una chiave.\n\nLe chiavi si guadagnano regalando la prima storia a qualcuno: nel bot scrivi /invita e mandagli il tuo link. Quando l'ascolta, la chiave è tua. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-08 21:30",
+      "text": "<b>Dietro la voce.</b>\n\nLa voce che senti è generata con intelligenza artificiale, e lo diciamo sempre. Le storie invece sono scritte una per una, per essere ascoltate a occhi chiusi: frasi corte, pause lunghe, niente che ti faccia aprire gli occhi.\n\nSolo adulti, niente di esplicito: tutto è suggerito, il resto lo immagini tu.\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-09 21:30",
+      "text": "Ti è mai successo di svegliarti e non ricordare come finiva?\n\nÈ il segno che ha funzionato. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post3-carosello-5.jpg"
+    },
+    {
+      "at": "2027-01-10 21:30",
+      "text": "<b>Votiamo.</b>\n\nChe epoca per la prossima storia?\n\n🎞 Anni Cinquanta\n🌃 Oggi\n✨ Un futuro tranquillo\n\n/vota nel bot: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "poll": {
+        "question": "Che epoca per la prossima storia?",
+        "options": [
+          "Anni Cinquanta",
+          "Oggi",
+          "Un futuro tranquillo"
+        ]
+      }
+    },
+    {
+      "at": "2027-01-11 21:30",
+      "text": "«Torna a letto. Io mi scaldo un momento, e poi ti faccio compagnia.»\n\n<i>L'ospite di mezzanotte</i>\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-12 21:30",
+      "text": "<b>I vostri desideri.</b>\n\nIn questi giorni me ne avete scritti tanti, in anonimo: fari, treni, terrazze, stanze chiuse a chiave. Uno di questi diventerà una storia.\n\nSe non l'hai ancora fatto, nel bot scrivi /desiderio. t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-13 21:30",
+      "text": "Una domanda sincera.\n\nDa quando ascolti le storie, dormi meglio?\n\n🌙 sì\n🔥 dormo meno, ma non mi lamento\n\nRispondi con una reazione.\n\n<i>18+ · Voce generata con AI</i>"
+    },
+    {
+      "at": "2027-01-14 21:30",
+      "text": "<b>Un mese di Diario notturno.</b>\n\nTrenta sere, quattro luoghi, quattro votazioni e tanti desideri sussurrati. Grazie a chi è rimasto sveglio con me fino a qui, e a chi si è addormentato prima del finale.\n\nSe sei arrivato adesso, si comincia dal treno: t.me/sonnoproibito_bot?start=canale\n\n<i>18+ · Voce generata con AI</i>",
+      "image": "channel/post1-manifesto.jpg"
+    }
+  ]
+}

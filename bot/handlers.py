@@ -1,26 +1,29 @@
 """Gestori dei messaggi: /start con verifica eta', storia gratis, abbonamento in Stelle,
-archivio, disdetta, voti, assistenza e comandi per l'amministratore."""
+archivio, disdetta, voti, inviti con chiavi, votazioni, desideri anonimi, assistenza
+e comandi per l'amministratore."""
 
-from html import escape
+import asyncio
 import json
 import logging
 import re
 import time
 import unicodedata
 from datetime import datetime
+from html import escape
 from zoneinfo import ZoneInfo
 
 from aiogram import Bot, F, Router
 from aiogram.exceptions import TelegramBadRequest
 from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.types import (
-    CallbackQuery, FSInputFile, InlineKeyboardButton, InlineKeyboardMarkup, LabeledPrice,
+    CallbackQuery, CopyTextButton, FSInputFile, InlineKeyboardButton, InlineKeyboardMarkup, LabeledPrice,
     Message, PreCheckoutQuery,
 )
 
 from . import texts as T
 from .config import Config
-from .db import DB, Story
+from .db import DB, REF_PREFIX, Story
+from .send import broadcast
 
 log = logging.getLogger(__name__)
 router = Router()
@@ -31,6 +34,7 @@ SUB_PAYLOAD = "sub30"
 # Stato conversazione minimo: chi sta per scrivere un commento o una richiesta di assistenza.
 _awaiting: dict[int, str] = {}
 _invoice_link: dict[int, str] = {}
+_username: list[str] = []
 
 
 # ---------------------------------------------------------------- utilita'
@@ -62,6 +66,14 @@ def _clean_source(raw: str | None) -> str | None:
 def slugify(title: str) -> str:
     s = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48] or f"storia-{int(time.time())}"
+
+
+async def bot_username(bot: Bot, cfg: Config) -> str:
+    if cfg.bot_username:
+        return cfg.bot_username.lstrip("@")
+    if not _username:
+        _username.append((await bot.get_me()).username or "sonnoproibito_bot")
+    return _username[0]
 
 
 async def invoice_link(bot: Bot, cfg: Config) -> str:
@@ -97,6 +109,14 @@ async def send_story(bot: Bot, db: DB, cfg: Config, uid: int, story: Story) -> N
     if not story.file_id and msg.audio:
         db.set_file_id(story.slug, msg.audio.file_id)
     count = db.record_play(uid, story.slug)
+    if count == 1:
+        ref = db.credit_referrer(uid)
+        if ref:
+            ref_user = db.user(ref)
+            try:
+                await bot.send_message(ref, T.KEY_EARNED.format(keys=ref_user["keys"]))
+            except Exception:  # l'invitante puo' aver bloccato il bot: la chiave resta comunque
+                log.info("avviso chiave a %s non consegnato", ref)
     user = db.user(uid)
     if count >= 3 and user and not user["asked_rating"]:
         db.set_user(uid, asked_rating=1)
@@ -199,7 +219,15 @@ async def _archive(uid: int, bot: Bot, db: DB, cfg: Config) -> None:
         await bot.send_message(uid, T.NO_STORIES)
         return
     sub = db.is_subscriber(uid)
-    rows = [[(("" if sub or s.is_free else "🔒 ") + s.title, f"play:{s.slug}")] for s in reversed(stories)]
+    rows = []
+    for s in reversed(stories):
+        if db.can_play(uid, s):
+            mark = ""
+        elif s.secret:
+            mark = T.ARCHIVE_SECRET_PREFIX
+        else:
+            mark = "🔒 "
+        rows.append([(mark + s.title, f"play:{s.slug}")])
     if not sub:
         rows.append([(T.BTN_SUBSCRIBE.format(price=cfg.stars_price), "url:" + await invoice_link(bot, cfg))])
     await bot.send_message(uid, T.ARCHIVE_HEADER, reply_markup=_kb(*rows))
@@ -228,11 +256,100 @@ async def cb_play(cb: CallbackQuery, bot: Bot, db: DB, config: Config) -> None:
         await cb.answer()
         await free_story(cb, bot, db, config)
         return
-    if not db.is_subscriber(uid):
-        await cb.answer(T.SUBSCRIBERS_ONLY, show_alert=True)
+    if not db.can_play(uid, story):
+        user = db.user(uid)
+        if user and user["keys"] > 0:
+            await cb.answer()
+            await bot.send_message(uid, T.KEY_ASK.format(title=escape(story.title), keys=user["keys"]),
+                                   reply_markup=_kb([(T.BTN_USE_KEY, f"key:{story.slug}")]))
+        else:
+            await cb.answer(T.SECRET_LOCKED if story.secret else T.SUBSCRIBERS_ONLY, show_alert=True)
         return
     await cb.answer()
     await send_story(bot, db, config, uid, story)
+
+
+@router.callback_query(F.data.startswith("key:"))
+async def cb_use_key(cb: CallbackQuery, bot: Bot, db: DB, config: Config) -> None:
+    uid = cb.from_user.id
+    story = db.story(cb.data[4:])
+    if story is None or story.publish_at > time.time():
+        await cb.answer(T.NO_STORIES, show_alert=True)
+        return
+    if not db.use_key(uid, story.slug):
+        await cb.answer(T.KEY_NONE, show_alert=True)
+        return
+    await cb.answer(T.KEY_USED)
+    await send_story(bot, db, config, uid, story)
+
+
+# ---------------------------------------------------------------- community
+
+@router.message(Command("invita"))
+async def cmd_invite(message: Message, bot: Bot, db: DB, config: Config) -> None:
+    if not await require_age(message, db):
+        return
+    uid = message.from_user.id
+    user = db.user(uid)
+    link = f"https://t.me/{await bot_username(bot, config)}?start={REF_PREFIX}{uid}"
+    await message.answer(
+        T.INVITE.format(link=link, keys=user["keys"], friends=db.referral_count(uid)),
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=[
+            [InlineKeyboardButton(text=T.BTN_SHARE, url="https://t.me/share/url?url="
+                                  + link + "&text=" + T.INVITE_SHARE.replace(" ", "%20"))],
+            [InlineKeyboardButton(text="Copia il link", copy_text=CopyTextButton(text=link))],
+        ]),
+        disable_web_page_preview=True,
+    )
+
+
+def _poll_kb(poll_id: int, options: list[str]) -> InlineKeyboardMarkup:
+    return _kb(*[[(o, f"vote:{poll_id}:{i}")] for i, o in enumerate(options)])
+
+
+@router.message(Command("vota"))
+async def cmd_vote(message: Message, db: DB) -> None:
+    if not await require_age(message, db):
+        return
+    p = db.last_poll()
+    if not p or p["closed"]:
+        await message.answer(T.VOTE_NONE)
+        return
+    await message.answer(T.VOTE_INTRO.format(question=escape(p["question"])),
+                         reply_markup=_poll_kb(p["id"], json.loads(p["options"])))
+
+
+@router.callback_query(F.data.startswith("vote:"))
+async def cb_vote(cb: CallbackQuery, db: DB) -> None:
+    try:
+        _, pid, opt = cb.data.split(":")
+        pid, opt = int(pid), int(opt)
+    except ValueError:
+        await cb.answer()
+        return
+    user = db.user(cb.from_user.id)
+    if not user or not user["age_ok"] or not db.vote(pid, cb.from_user.id, opt):
+        await cb.answer(T.VOTE_CLOSED, show_alert=True)
+        return
+    option = json.loads(db.poll(pid)["options"])[opt]
+    await cb.answer(T.VOTE_THANKS.format(option=option).replace("<b>", "").replace("</b>", ""),
+                    show_alert=True)
+
+
+@router.message(Command("desiderio"))
+async def cmd_wish(message: Message, db: DB) -> None:
+    if not await require_age(message, db):
+        return
+    _awaiting[message.from_user.id] = "wish"
+    await message.answer(T.WISH_ASK)
+
+
+@router.message(Command("canale"))
+async def cmd_channel(message: Message, config: Config) -> None:
+    if config.channel_url:
+        await message.answer(T.CHANNEL.format(url=config.channel_url))
+    else:
+        await message.answer(T.CHANNEL_NONE)
 
 
 # ---------------------------------------------------------------- abbonamento
@@ -426,13 +543,16 @@ async def cmd_reviews(message: Message, db: DB, config: Config) -> None:
     await message.answer("\n\n".join(f"{r['score']}/5 · «{escape(r['comment'])}»" for r in rows))
 
 
-@router.message(F.audio & F.caption.startswith("#storia"))
+@router.message(F.audio & F.caption.regexp(r"^#(storia|segreta)\b"))
 async def admin_new_story(message: Message, db: DB, config: Config) -> None:
     """Aggiunge una storia senza rideploy: l'admin invia l'mp3 con didascalia
-    `#storia Titolo | frase di lancio | 2026-12-20 23:00` (data facoltativa)."""
+    `#storia Titolo | frase di lancio | 2026-12-20 23:00` (data facoltativa).
+    Con `#segreta` al posto di `#storia` la storia si apre solo con una chiave."""
     if not _is_admin(message, config):
         return
-    parts = [p.strip() for p in message.caption[len("#storia"):].split("|")]
+    secret = message.caption.startswith("#segreta")
+    tag_len = len("#segreta") if secret else len("#storia")
+    parts = [p.strip() for p in message.caption[tag_len:].split("|")]
     title = parts[0] if parts and parts[0] else (message.audio.title or "Senza titolo")
     teaser = parts[1] if len(parts) > 1 else ""
     publish_at = int(time.time())
@@ -444,8 +564,82 @@ async def admin_new_story(message: Message, db: DB, config: Config) -> None:
             await message.answer("Data non valida: usa AAAA-MM-GG HH:MM")
             return
     slug = slugify(title)
-    db.add_story(slug, title, teaser, message.audio.file_id, message.audio.duration or 0, publish_at)
-    await message.answer(f"Storia salvata: <b>{escape(title)}</b> ({slug}), esce il {_date(publish_at, config)}.")
+    db.add_story(slug, title, teaser, message.audio.file_id, message.audio.duration or 0, publish_at,
+                 secret=secret)
+    kind = "Storia segreta" if secret else "Storia"
+    await message.answer(f"{kind} salvata: <b>{escape(title)}</b> ({slug}), esce il {_date(publish_at, config)}.")
+
+
+@router.message(Command("sondaggio"))
+async def cmd_new_poll(message: Message, command: CommandObject, bot: Bot, db: DB, config: Config) -> None:
+    """/sondaggio Domanda | opzione 1 | opzione 2 [| opzione 3 ...]: apre la votazione
+    (chiude la precedente) e la manda a tutti i maggiorenni con le notifiche attive."""
+    if not _is_admin(message, config):
+        return
+    parts = [p.strip() for p in (command.args or "").split("|") if p.strip()]
+    if len(parts) < 3 or len(parts) > 7:
+        await message.answer("Uso: /sondaggio Domanda | opzione 1 | opzione 2 (da 2 a 6 opzioni)")
+        return
+    question, options = parts[0], [o[:60] for o in parts[1:]]
+    pid = db.create_poll(question, options)
+    uids = db.audience("tutti")
+    await message.answer(f"Votazione #{pid} aperta. La mando a {len(uids)} persone.")
+
+    async def _go() -> None:
+        n = await broadcast(bot, db, uids, T.VOTE_INTRO.format(question=escape(question)),
+                            reply_markup=_poll_kb(pid, options))
+        await message.answer(f"Votazione #{pid} consegnata a {n} persone. Risultati: /risultati")
+    asyncio.create_task(_go())
+
+
+@router.message(Command("risultati"))
+async def cmd_results(message: Message, command: CommandObject, db: DB, config: Config) -> None:
+    """/risultati mostra la votazione in corso; /risultati chiudi la chiude."""
+    if not _is_admin(message, config):
+        return
+    p = db.last_poll()
+    if not p:
+        await message.answer("Nessuna votazione.")
+        return
+    if (command.args or "").strip().lower() == "chiudi":
+        db.close_poll(p["id"])
+    res = db.poll_results(p["id"])
+    total = sum(n for _, n in res) or 1
+    lines = [f"<b>#{p['id']} {escape(p['question'])}</b>"
+             + (" (chiusa)" if p["closed"] or (command.args or "").strip().lower() == "chiudi" else "")]
+    lines += [f"{escape(o)}: {n} ({round(100 * n / total)}%)" for o, n in res]
+    await message.answer("\n".join(lines))
+
+
+@router.message(Command("desideri"))
+async def cmd_wishes(message: Message, db: DB, config: Config) -> None:
+    """Gli ultimi desideri anonimi: idee per le storie. Senza nomi ne' id."""
+    if not _is_admin(message, config):
+        return
+    rows = db.recent_wishes()
+    if not rows:
+        await message.answer("Nessun desiderio per ora.")
+        return
+    await message.answer("\n\n".join(f"• {escape(r['text'])}" for r in rows))
+
+
+@router.message(Command("annuncio"))
+async def cmd_broadcast(message: Message, command: CommandObject, bot: Bot, db: DB, config: Config) -> None:
+    """/annuncio abbonati|liberi|ex|tutti testo: un messaggio a un gruppo di utenti."""
+    if not _is_admin(message, config):
+        return
+    try:
+        who, text = (command.args or "").split(maxsplit=1)
+        uids = db.audience(who.lower())
+    except (ValueError, KeyError):
+        await message.answer("Uso: /annuncio abbonati|liberi|ex|tutti testo")
+        return
+    await message.answer(f"Invio a {len(uids)} persone ({who}).")
+
+    async def _go() -> None:
+        n = await broadcast(bot, db, uids, escape(text))
+        await message.answer(f"Annuncio consegnato a {n} persone.")
+    asyncio.create_task(_go())
 
 
 @router.message(Command("rispondi"))
@@ -472,6 +666,9 @@ async def free_text(message: Message, bot: Bot, db: DB, config: Config) -> None:
         db.set_rating_comment(uid, message.text)
         await message.answer(T.RATE_PUBLISH_ASK, reply_markup=_kb(
             [(T.RATE_PUBLISH_YES, "pub:yes"), (T.RATE_PUBLISH_NO, "pub:no")]))
+    elif state == "wish":
+        db.add_wish(uid, message.text)
+        await message.answer(T.WISH_THANKS)
     elif state == "support":
         payload = json.dumps({"utente": uid, "username": message.from_user.username}, ensure_ascii=False)
         for admin in config.admin_ids:
