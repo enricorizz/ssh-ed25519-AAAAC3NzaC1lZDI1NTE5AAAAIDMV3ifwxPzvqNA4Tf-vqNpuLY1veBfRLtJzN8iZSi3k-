@@ -49,6 +49,16 @@ addormentarsi. Solo maggiorenni, voce generata con AI.
 - `content/audio/`: gli mp3 pronti. Ora c'è la storia gratuita.
 - `content/scripts/`: i copioni (4 storie). `scripts/tts_text.py` li divide in blocchi per
   ElevenLabs. Voce usata: *Elena V. – Warm Storyteller*, modello `eleven_v4`.
+- `scripts/make_episode.py`: dal copione all'episodio finito in un comando. Chiede la voce a
+  ElevenLabs (serve `ELEVENLABS_API_KEY`), aggiunge il sottofondo fino a 20 minuti, salva
+  l'mp3 per il bot e con `--video` anche un video 1920x1080 per YouTube; `--catalog` aggiorna
+  `stories.json`. `--dry-run` mostra il costo in caratteri senza spendere niente:
+  ```bash
+  python scripts/make_episode.py content/scripts/02-la-villa-sul-lago.md --dry-run
+  python scripts/make_episode.py content/scripts/02-la-villa-sul-lago.md --video --catalog
+  ```
+  Costo indicativo: circa 1 credito per carattere, cioè 4.000–6.000 crediti a storia con
+  i copioni attuali (circa 0,40–0,50 € ai prezzi API di dicembre 2026).
 
 **Attenzione:** al lancio servono altre storie narrate, altrimenti gli abbonati non ricevono
 niente di nuovo. I copioni 2–4 sono pronti; la narrazione richiede un piano ElevenLabs a
