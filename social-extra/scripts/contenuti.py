@@ -275,4 +275,19 @@ DAYS = {
   dict(t="13:30", big="Maschera nera\no maschera d'oro?", small="scegli tu, stasera la indossi"),
   dict(t="17:00", big="Stanotte\nun ballo\na lume di candela.", small="ascolta stanotte · link in bio"),
  ]),
+ "0101": dict(reels=[
+  dict(t="07:30", sub="Il primo giorno dell'anno è lento.", vo="[softly] Il primo giorno dell'anno non ha fretta. Le strade sono vuote, la casa è silenziosa... resta sotto le coperte ancora un po'. Non c'è niente che debba succedere adesso.", cap="Il primo giorno dell'anno non ha fretta.\n\nLe strade sono vuote, la casa è silenziosa. Resta sotto le coperte ancora un po'."),
+  dict(t="13:00", sub="Coriandoli ancora sul pavimento.", vo="[whispering] Ci sono ancora coriandoli sul pavimento, e un bicchiere lasciato a metà. Ieri sera c'era rumore. Oggi ci sei solo tu... e una voce che ti aspetta.", cap="Coriandoli ancora sul pavimento, un bicchiere lasciato a metà.\n\nIeri il rumore. Oggi solo silenzio, e una voce che ti aspetta."),
+  dict(t="17:30", sub="La prima sera dell'anno.", vo="[softly] Fuori fa buio presto. È la prima sera dell'anno, e non devi andare da nessuna parte. Accendi una luce sola. Il resto... lo porto io.", cap="La prima sera dell'anno, e non devi andare da nessuna parte.\n\nAccendi una luce sola. Il resto lo porto io."),
+  dict(t="23:15", sub="La prima notte dell'anno.", vo="[whispering] Questa è la prima notte dell'anno. Lasciala cominciare piano. Appoggia la testa, respira con me... e lascia che sia la mia voce l'ultima cosa che senti.", cap="La prima notte dell'anno: lasciala cominciare piano.\n\nRespira con me, e lascia che la mia voce sia l'ultima cosa che senti."),
+ ], posts=[
+  dict(t="09:30", q="Il primo giorno\ndell'anno\nnon ha fretta.", cap="Il primo giorno dell'anno non ha fretta.\n\nNiente sveglie, niente impegni. Solo tempo per te."),
+  dict(t="16:00", q="Un anno nuovo\nsi comincia\na occhi chiusi.", cap="Un anno nuovo si comincia a occhi chiusi.\n\nStasera, cuffie e luce bassa."),
+  dict(t="18:00", q="Dopo il rumore\nviene sempre\nil silenzio.", cap="Dopo il rumore viene sempre il silenzio.\n\nE nel silenzio una voce si sente meglio."),
+  dict(t="21:00", q="La prima notte\ndell'anno\nmerita una storia.", cap="La prima notte dell'anno merita una storia.\n\nScegli la tua e lasciati accompagnare nel sonno."),
+ ], stories=[
+  dict(t="10:30", big="Ancora a letto\no già in piedi?", small="dimmi la verità in DM"),
+  dict(t="13:30", big="Il tuo proposito\nper il 2027?", small="scrivimelo, resta tra noi"),
+  dict(t="17:00", big="Stanotte\nla prima storia\ndell'anno.", small="ascolta stanotte · link in bio"),
+ ]),
 }
