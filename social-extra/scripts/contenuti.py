@@ -290,4 +290,19 @@ DAYS = {
   dict(t="13:30", big="Il tuo proposito\nper il 2027?", small="scrivimelo, resta tra noi"),
   dict(t="17:00", big="Stanotte\nla prima storia\ndell'anno.", small="ascolta stanotte · link in bio"),
  ]),
+ "0102": dict(reels=[
+  dict(t="07:30", sub="Sabato. La sveglia può aspettare.", vo="[softly] È sabato, e la sveglia non ha suonato. Le feste stanno finendo, ma oggi no... oggi è ancora tuo. Gira il cuscino dal lato fresco, e richiudi gli occhi.", cap="È sabato, e la sveglia non ha suonato.\n\nLe feste stanno finendo, ma oggi è ancora tuo. Gira il cuscino dal lato fresco."),
+  dict(t="13:00", sub="Una biblioteca, dopo la chiusura.", vo="[whispering] La biblioteca è chiusa da un'ora. Le luci sono spente, tranne una lampada verde in fondo alla sala. Qualcuno ha lasciato un libro aperto... e una sedia accanto, per te.", cap="La biblioteca è chiusa da un'ora.\n\nResta accesa solo una lampada verde in fondo alla sala. E accanto al libro aperto c'è una sedia libera."),
+  dict(t="17:30", sub="Leggimi qualcosa.", vo="[softly] Tra gli scaffali si sente solo il fruscio delle pagine. Lei si siede vicino, abbassa la voce, e comincia a leggere. Non per tutti... solo per te.", cap="Tra gli scaffali si sente solo il fruscio delle pagine.\n\nLei abbassa la voce e comincia a leggere. Solo per te."),
+  dict(t="23:15", sub="L'ultima pagina, al buio.", vo="[whispering] Siamo all'ultima pagina. La lampada si spegne, ma la storia continua lo stesso... parola dopo parola, sempre più piano. Lasciati portare via.", cap="Siamo all'ultima pagina, e la lampada si spegne.\n\nLa storia continua lo stesso, parola dopo parola, sempre più piano."),
+ ], posts=[
+  dict(t="09:30", q="Il sabato\nnon si apre\nprima delle dieci.", cap="Il sabato non si apre prima delle dieci.\n\nColazione lenta, telefono lontano."),
+  dict(t="16:00", q="Ci sono voci\nfatte per leggere\nad alta voce.", cap="Ci sono voci fatte per leggere ad alta voce.\n\nStasera ne senti una, vicinissima."),
+  dict(t="18:00", q="Un libro aperto\ne una sedia libera\naccanto.", cap="Un libro aperto e una sedia libera accanto.\n\nL'invito è per stanotte."),
+  dict(t="21:00", q="Stanotte\nnon leggi tu.\nAscolti.", cap="Stanotte non leggi tu. Ascolti.\n\nCuffie, luce spenta, e una storia raccontata piano."),
+ ], stories=[
+  dict(t="10:30", big="Colazione a letto\no al bar?", small="dimmi la verità in DM"),
+  dict(t="13:30", big="Carta\no audio?", small="come preferisci le storie?"),
+  dict(t="17:00", big="Stanotte\nqualcuno legge\nper te.", small="ascolta stanotte · link in bio"),
+ ]),
 }
