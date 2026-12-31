@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 # Contenuti extra di Claude (slot fissi) per giorno. Chiave = 'MMDD'.
 TAGS = "#sonnoproibito #storieaudio #storieperdormire #insonnia #asmritalia #vocenarrante #buonanotte #audiostorie"
-FOOT = "Solo maggiorenni · 18+ · Voce generata con AI"
-def link(d): return f"t.me/sonnoproibito_bot?start=social_{d}"
+# Regole di Enrico del 31/12/2026: fuori da Telegram nessun link Telegram, mai storie gratis.
+FOOT = "🔞 Solo 18+. Voce narrante generata con AI."
+LINK = "👉 Ascolta dal browser: https://sonnoproibito-bot.vercel.app\nOppure clicca il link in bio."
+def caption(cap): return f"{cap}\n\n{LINK}\n\n{FOOT}\n\n{TAGS}"
 
 DAYS = {
 "1219": dict(
