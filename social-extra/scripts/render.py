@@ -45,7 +45,7 @@ def story(d,i,s):
     img=bg_frame(f's{d}{i}',1080,1920); brand(img,300)
     lines_block(img,s['big'],fnt(SI,96),880,CREAM)
     shadow(img,(540,1400),s['small'],fnt(SANS,32),GOLD,3)
-    shadow(img,(540,1700),'@sonnoproibito_bot · 18+',fnt(SANS,26),GREY,3)
+    shadow(img,(540,1700),'sonnoproibito-bot.vercel.app · 18+',fnt(SANS,26),GREY,3)
     return img.convert('RGB')
 
 def split_voice(mp3,n,out):
@@ -89,8 +89,8 @@ def reel(d,i,r,wav,tmp):
         lines_block(im,wrap(c,fnt(SI,64),900),fnt(SI,64),1380,CREAM); p=f'{tmp}/s{k}.png'; im.save(p); subs.append((p,t,t+dt)); t+=dt
     im=Image.new('RGBA',(W,H),(8,6,10,235)); brand(im,640)
     lines_block(im,'Stanotte la storia\ncontinua al buio.',fnt(SI,86),830,CREAM)
-    shadow(im,(540,1030),'link in bio · bot Telegram',fnt(SANS,34),GREY,3)
-    shadow(im,(540,1090),'@sonnoproibito_bot',fnt(SANS,34),GOLD,3)
+    shadow(im,(540,1030),'ascolta dal browser · link in bio',fnt(SANS,34),GREY,3)
+    shadow(im,(540,1090),'sonnoproibito-bot.vercel.app',fnt(SANS,34),GOLD,3)
     shadow(im,(540,1700),'solo maggiorenni · 18+ · voce generata con AI',fnt(SANS,26),GREY,3)
     im.save(f'{tmp}/end.png'); te=total-end
     inp=['-loop','1','-framerate','30','-t',f'{total:.2f}','-i',f'{tmp}/bg.png','-loop','1','-framerate','30','-t',f'{total:.2f}','-i',f'{tmp}/end.png']
